@@ -1,0 +1,26 @@
+.about-section {
+  background-color: #1abc9c;
+  min-height: 97vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.about-section h2 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  background-color: #fff;
+  border-radius: 3px;
+}
+
+.about-section p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}

@@ -1,0 +1,47 @@
+<app-head-line class="" [title]="'CONTACT SECTION'"></app-head-line>
+<section class="contact-section container py-5 mt-5">
+  <form class="mx-auto contact-form">
+    <div class="mb-4">
+      <input
+        id="user"
+        type="text"
+        class="form-control"
+        placeholder="userName"
+        [(ngModel)]="userName"
+        name="username"
+      />
+    </div>
+
+    <div class="mb-4">
+      <input
+        type="number"
+        class="form-control"
+        placeholder="userAge"
+        [(ngModel)]="userAge"
+        name="userage"
+      />
+    </div>
+
+    <div class="mb-4">
+      <input
+        type="email"
+        class="form-control"
+        placeholder="userEmail"
+        [(ngModel)]="userEmail"
+        name="useremail"
+      />
+    </div>
+
+    <div class="mb-4">
+      <input
+        type="password"
+        class="form-control"
+        placeholder="userPassword"
+        [(ngModel)]="userPass"
+        name="userPassword"
+      />
+    </div>
+
+    <button type="submit" class="btn btn-success d-block mx-auto px-5 py-2">Send Message</button>
+  </form>
+</section>

@@ -1,0 +1,32 @@
+<app-head-line [title]="'PORTOLIO COMPONENT'"></app-head-line>
+
+<section id="portfolio" class="py-5 text-center bg-white">
+  <div class="container mt-5">
+    <div class="row g-4 justify-content-center">
+      <div class="col-12 col-sm-6 col-lg-4" *ngFor="let item of items">
+        <div
+          class="portfolio-card position-relative overflow-hidden rounded-3 shadow-sm"
+          (click)="openImage(item)"
+        >
+          <img [src]="item.image" alt="portfolio" class="img-fluid w-100 rounded-3" />
+
+          <div
+            class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+          >
+            <i class="fa fa-plus text-white display-3"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="popup d-flex align-items-center justify-content-center"
+    *ngIf="selectedImage"
+    (click)="closeImage()"
+  >
+    <div class="popup-content">
+      <img [src]="selectedImage" class="img-fluid rounded-3 shadow-lg" alt="expanded" />
+    </div>
+  </div>
+</section>
